@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Local app data and generated artifacts
+backend/data/*.db
+backend/temp/
+backend/tmp_*.png
+backend/models/*.onnx
+backend/models/*.bin
+
+# OS/editor
+.DS_Store
+Thumbs.db

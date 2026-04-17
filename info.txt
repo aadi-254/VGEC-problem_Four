@@ -1,0 +1,45 @@
+Here's a clean project summary you can use for your GitHub repository:
+
+---
+
+**PS04 — AI-Based OCR Solution for Multi-Foreign Languages**
+*CODESTORM Hackathon 2K26 · Gujarat Technological University*
+
+---
+
+**Project Summary**
+
+An AI-powered OCR web application that extracts, identifies, and translates text from images and scanned PDFs containing multiple foreign language scripts — including Arabic, Chinese, Japanese, Korean, Devanagari, and Cyrillic — while preserving the original document layout and structure.
+
+---
+
+**Tech Stack**
+
+- **Frontend:** React.js 
+- **AI/OCR Engine:** Claude Vision API (claude-sonnet-4-20250514)
+- **PDF Export:** jsPDF / pdfmake
+- **JSON Export:** Native browser download
+- **Language Support:** Arabic, CJK, Devanagari, Cyrillic, Latin
+
+---
+
+**Key Features**
+
+- Upload image or PDF → instant OCR across all major foreign scripts
+- Per-block language detection with confidence score
+- English translation with optional back-translation
+- Mixed-language document support (multiple scripts on one page)
+- Side-by-side view with bounding box highlights
+- Structured JSON export per block (language, confidence, original, translation)
+- Translated PDF export with preserved layout
+
+---
+
+**How It Works**
+
+1. User uploads an image or PDF
+2. Claude Vision API reads each text block, detects the language, and translates it
+3. Results are displayed side-by-side with the original image
+4. User downloads structured JSON or exports a translated PDF
+
+---

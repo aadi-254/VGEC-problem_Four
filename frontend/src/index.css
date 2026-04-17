@@ -1,0 +1,26 @@
+:root {
+  --bg-1: #fff8e8;
+  --bg-2: #ffe4d1;
+  --ink: #18222f;
+  --card: #ffffff;
+  --line: #d7c9b9;
+  --brand: #e35d1f;
+  --brand-2: #0d6efd;
+  --ok: #107658;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Space Grotesk", "Segoe UI", Tahoma, sans-serif;
+  background: radial-gradient(circle at top right, var(--bg-2), transparent 35%),
+    linear-gradient(135deg, var(--bg-1), #fffdf7 45%, #fff);
+}
+
+#root {
+  min-height: 100vh;
+}
